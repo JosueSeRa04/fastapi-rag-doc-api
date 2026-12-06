@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - RAG_DB_PATH=/data/rag_docs.db
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    volumes:
+      - rag_data:/data
+    restart: unless-stopped
+
+volumes:
+  rag_data:

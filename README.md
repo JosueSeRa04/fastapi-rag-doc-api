@@ -30,12 +30,22 @@ POST /query     ──► Query Embedding ──► Cosine Similarity (top_k >= 
 
 ## Quickstart
 
+### Local (Python)
+
 ```bash
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
+### Docker
+
+```bash
+docker compose up --build
+```
+
 Interactive Swagger docs will be available at `http://127.0.0.1:8000/docs`.
+
+> **Portfolio note:** Because my production work in banking and B2B SaaS lives in private repositories under NDA, this public repo is a clean, self-contained reference implementation demonstrating how I structure FastAPI services, parameterized SQLite/SQL storage, RAG retrieval, grounding safeguards, Docker packaging, and automated `pytest` tests.
 
 ### Example Requests
 
